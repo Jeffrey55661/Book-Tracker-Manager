@@ -1,6 +1,6 @@
 //
 //  Persistence.swift
-//  Assignment4
+//  BookTrackerManager
 //
 //  Created by Jeffrey Chiang on 2026-02-10.
 //
@@ -29,7 +29,7 @@ struct PersistenceController {
     let container: NSPersistentContainer
 
     init(inMemory: Bool = false) {
-        container = NSPersistentContainer(name: "Assignment4")
+        container = NSPersistentContainer(name: "BookTrackerManager")
         if inMemory {
             container.persistentStoreDescriptions.first!.url = URL(fileURLWithPath: "/dev/null")
         }

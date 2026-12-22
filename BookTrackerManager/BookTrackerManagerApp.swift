@@ -1,6 +1,6 @@
 //
-//  Assignment4App.swift
-//  Assignment4
+//  BookTrackerManagerApp.swift
+//  BookTrackerManager
 //
 //  Created by Jeffrey Chiang on 2026-02-10.
 //
@@ -9,7 +9,7 @@ import SwiftUI
 import CoreData
 
 @main
-struct Assignment4App: App {
+struct BookTrackerManagerApp: App {
     let persistenceController = PersistenceController.shared
 
     var body: some Scene {

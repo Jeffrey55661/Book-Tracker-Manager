@@ -1,6 +1,6 @@
 //
 //  MembersTabView.swift
-//  Assignment4
+//  BookTrackerManager
 //
 //  Created by Jeffrey Chiang on 2026-02-10.
 //
