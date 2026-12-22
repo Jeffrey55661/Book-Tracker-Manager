@@ -1,0 +1,9 @@
+# macOS
+.DS_Store
+
+# Xcode user settings
+xcuserdata/
+
+# Build output
+DerivedData/
+build/
